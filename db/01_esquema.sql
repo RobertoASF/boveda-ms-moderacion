@@ -1,0 +1,2 @@
+-- Tablas del microservicio de moderacion.
+-- Ejecutar conectado como BOVEDA_MODERACION.
