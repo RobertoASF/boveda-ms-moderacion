@@ -19,7 +19,7 @@ seguridad:
   jwt:
     secreto: ${JWT_SECRETO:clave-local-boveda-mitica-solo-desarrollo-2026}
   rutas-publicas:
-  rutas-publicas-get:
+  rutas-publicas-get: /api/moderacion/normas
 
 management:
   endpoints:
@@ -30,3 +30,7 @@ management:
 springdoc:
   swagger-ui:
     path: /swagger-ui.html
+
+servicio:
+  foro-url: ${FORO_URL:http://localhost:8084}
+  clave-interna: ${CLAVE_INTERNA:clave-interna-local-boveda}
